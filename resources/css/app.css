@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-primary: #7152F3;
+    --color-primary-5persen: #7152F30D;
+    --color-primaryShadow: var(--color-gray-700);
+    
+    --color-gray-5persen: #A2A1A80D;
+    --color-grayColor: #A2A1A8;
+    
+
+    --color-darkbg: #16151C;
+    --color-black-sedeng: #16151CE5;
+
+    --color-modaldark: #1e1e2f;
+    --color-formdark: #2b2b3c;
+
+    --color-dark-card: #2a2a2a;
+
+}

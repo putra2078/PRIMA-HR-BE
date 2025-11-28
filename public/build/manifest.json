@@ -1,0 +1,22 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-KO2PqGO3.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-l0sNRNKZ.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/js/notyf.js": {
+    "file": "assets/notyf-BCoOvwLh.js",
+    "name": "notyf",
+    "src": "resources/js/notyf.js",
+    "isEntry": true,
+    "css": [
+      "assets/notyf-KOmfmGu7.css"
+    ]
+  }
+}
